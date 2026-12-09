@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Heading */
+h1 {
+  background-color: #081b31;
+  color: #fff;
+  text-align: center;
+  height: 5rem;
+  line-height: 5rem;
+  font-size: 2rem;
+  width: 100%;
+}
+
+/* Choices */
+.choice {
+  height: 165px;
+  width: 165px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  transition: 0.3s ease;
+}
+
+.choice:hover {
+  cursor: pointer;
+  background-color: #081b31;
+}
+
+/* Images */
+img {
+  height: 150px;
+  width: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  max-width: 100%;
+}
+
+/* Choices Container */
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  gap: 3rem;
+  padding: 0 15px;
+}
+
+/* Score Board */
+.score-board {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  margin-top: 3rem;
+  gap: 5rem;
+  flex-wrap: wrap;
+}
+
+.score {
+  text-align: center;
+}
+
+/* Message Container */
+.msg-container {
+  text-align: center;
+  margin-top: 5rem;
+  padding: 0 15px;
+}
+
+#msg {
+  font-size: 2rem;
+  background-color: #081b31;
+  color: #fff;
+  display: inline-block;
+  padding: 1rem;
+  border-radius: 1rem;
+  max-width: 100%;
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 1.7rem;
+    height: 4.5rem;
+    line-height: 4.5rem;
+  }
+
+  .choices {
+    gap: 2rem;
+    margin-top: 40px;
+  }
+
+  .choice {
+    height: 140px;
+    width: 140px;
+  }
+
+  img {
+    height: 130px;
+    width: 130px;
+  }
+
+  .score-board {
+    gap: 3rem;
+    font-size: 1.7rem;
+    margin-top: 2.5rem;
+  }
+
+  .msg-container {
+    margin-top: 4rem;
+  }
+
+  #msg {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 480px) {
+  h1 {
+    font-size: 1.4rem;
+    height: 4rem;
+    line-height: 4rem;
+  }
+
+  .choices {
+    gap: 1rem;
+    margin-top: 30px;
+  }
+
+  .choice {
+    height: 110px;
+    width: 110px;
+  }
+
+  img {
+    height: 100px;
+    width: 100px;
+  }
+
+  .score-board {
+    gap: 2rem;
+    font-size: 1.4rem;
+    margin-top: 2rem;
+  }
+
+  .msg-container {
+    margin-top: 3rem;
+  }
+
+  #msg {
+    font-size: 1.1rem;
+    padding: 0.8rem;
+  }
+}
+/* Small Mobile */
+@media screen and (max-width: 320px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+  .choices {
+    gap: 0.5rem;
+  }
+  .choice {
+    height: 90px;
+    width: 90px;
+  }
+
+  img {
+    height: 80px;
+    width: 80px;
+  }
+
+  .score-board {
+    gap: 1.5rem;
+    font-size: 1.2rem;
+  }
+
+  #msg {
+    font-size: 1rem;
+  }
+}
